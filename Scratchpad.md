@@ -4,4 +4,7 @@ This is a scratchpad page, to store links and notes by myself, aakash, because I
 
 This is how we can download kml of google location history:
 https://google.com/maps/timeline/kml?startTime=$start_seconds&endTime=$end_seconds
+
 (reference: https://support.google.com/maps/forum/AAAAQuUrST828h1FDga4ps)
+
+On a sidenote, https://www.google.com/maps/timeline here you can download all of your location history, ever.
