@@ -8,3 +8,8 @@ https://google.com/maps/timeline/kml?startTime=$start_seconds&endTime=$end_secon
 (reference: https://support.google.com/maps/forum/AAAAQuUrST828h1FDga4ps)
 
 On a sidenote, https://www.google.com/maps/timeline here you can download all of your location history, ever.
+
+# Scratchpad-scratchpad
+
+## README
+Used this readme template: https://gist.github.com/PurpleBooth/109311bb0361f32d87a2
