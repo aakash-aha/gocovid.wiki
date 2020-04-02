@@ -2,9 +2,9 @@ Welcome to the gocovid wiki!
 
 # What is GoCovid?
 
-GoCovid is an open-source project to screen potential nCoV-exposed persons through data science.
+GoCovid is an open-source project using crowd-sourced and google location data to screen potential nCoV-exposed persons through data science.
 
-GoCovid runs on all android, iPhone and windows phones as a webapp.
+GoCovid runs on all phones and networked devices as a webapp.
 
 GoCovid tells you if you are sitting near a person exposed to or infected by the deadly COVID-19.
 
