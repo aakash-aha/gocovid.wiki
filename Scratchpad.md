@@ -13,3 +13,8 @@ On a sidenote, https://www.google.com/maps/timeline here you can download all of
 
 ## README
 Used this readme template: https://gist.github.com/PurpleBooth/109311bb0361f32d87a2
+
+## Creating a django app
+
+- Installing django - https://docs.djangoproject.com/en/3.0/howto/windows/
+- writing the first django app: https://docs.djangoproject.com/en/3.0/intro/tutorial01/
