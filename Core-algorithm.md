@@ -1,0 +1,1 @@
+The core algorithm decides if the person in question might be potentially exposed to nCoV.
